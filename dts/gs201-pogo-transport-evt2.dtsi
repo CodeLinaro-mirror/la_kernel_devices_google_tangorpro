@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-only
 /*
- * Google GS201 Pogo transport for Tangorpro DEV
+ * Google GS201 Pogo transport for Tangorpro EVT2
  *
  * Copyright (c) 2022 Google, LLC
  *
@@ -13,10 +13,9 @@
 		__overlay__ {
 
 			google_pogo: google,pogo {
+				/delete-property/ pogo-acc-capable;
 				pogo-acc-hall-only;
 			};
 		};
 	};
 };
-
-
